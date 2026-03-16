@@ -1,0 +1,16 @@
+{
+    "perfil": {
+        "nome": "ezequiel",
+        "idade": 25 
+    },
+    "escolaridade": {
+        "escola": "ceopa",
+        "curso": "DS",
+        "conclusão do fundamental": "2023"
+    },
+    "endereço": {
+        "rua": "Estrada de Bateias km12",
+        "bairro": "Bateias",
+        "cep": "08330001"
+    }
+}
